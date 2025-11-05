@@ -1,0 +1,91 @@
+.principal{
+display: flex;        
+    justify-content: center;    
+    align-items: center;   
+    flex-direction: column;  
+    min-height: 100vh;          
+    background-color: #ffffff;
+    font-family: 'Arial', sans-serif;
+.task-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 12px;
+  height: 300px; 
+  width: 600px;
+  background-color: #000000; 
+  .title_container {
+    border-radius: 12px 12px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #440D0F; 
+    width: 100%;
+    height: 40px;
+    font-weight: bold;
+    color: #AF9BB6;
+  }
+
+  .containerAgregarTarea {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box; 
+
+    .camposAgregarTarea {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      gap: 15px;
+    }
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    width: 100%;
+    color: #AF9BB6;
+
+    label {
+      margin-bottom: 5px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+
+    input {
+      background-color: #440D0F;
+      color: #AF9BB6;
+      height: 30px;
+      width: 100%; 
+      border-radius: 5px;
+      border: none;
+      padding: 5px 10px;
+      box-sizing: border-box; 
+    }
+  }
+
+  button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #440D0F;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+
+    &:hover:not(:disabled) {
+      background-color: #6a1a1d;
+    }
+
+    &:disabled {
+      background-color: #999;
+      cursor: not-allowed;
+    }
+  }
+}
+}

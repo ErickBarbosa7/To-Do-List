@@ -1,0 +1,27 @@
+<div class="principal">
+
+<div class="containerSubprincipal">
+<form (ngSubmit)="alEnviar()" class="task-form">
+    <div class="title_container">Task Manager</div>
+    <div class="containerAgregarTarea">
+
+    <div class="camposAgregarTarea">
+    <div class="form-group">
+        <label for="titulo">Título:</label>
+        <input type="text" id="titulo" [(ngModel)]="tituloTarea" name="titulo" placeholder="Ej. Comprar leche"/>
+    </div>
+    <div class="form-group">
+        <label for="descripcion">Descripcion:</label>
+        <input type="text" id="descripcion" [(ngModel)]="descripcionTarea" name="descripcion" placeholder="Ej. Ir al supermercado"/>
+    </div>
+    </div>
+    <button Type="submit" [disabled]="!tituloTarea.trim() || !descripcionTarea.trim()">
+        Agregar Tarea
+    </button>
+</div>
+    
+</form>
+<tarea-list></tarea-list>
+</div>
+
+</div>

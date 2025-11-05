@@ -1,0 +1,101 @@
+
+:host {
+  display: block;
+  width: 100%;
+  max-width: 800px; 
+  margin-top: 24px;
+}
+
+.tabla-tareas {
+  width: 100%;
+  border-collapse: collapse; 
+  color: #d1d1d1;
+  font-size: 14px;
+  background-color: #2a2a2e; 
+  border-radius: 8px;
+  overflow: hidden; 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.tabla-tareas th {
+  background-color: #3a1e1f; 
+  color: #e0e0e0;
+  padding: 14px 12px;
+  text-align: left;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tabla-tareas td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #3f3f44; 
+}
+
+.tabla-tareas tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tabla-tareas tbody tr.completada {
+  td {
+    color: #777;
+    text-decoration: line-through; 
+  }
+  
+  .btn-accion {
+    opacity: 0.5;
+  }
+
+  .btn-reabrir {
+    opacity: 1;
+  }
+}
+
+.columna-acciones {
+  display: flex;
+  align-items: center;
+  gap: 8px; 
+}
+
+.btn-accion {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 50%; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+
+  svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.btn-modificar svg {
+  fill: #f0c44c; 
+}
+.btn-completar svg {
+  fill: #34a853; 
+}
+.btn-reabrir svg {
+  fill: #ea4335; 
+}
+.btn-eliminar svg {
+  fill: #ea4335; 
+}
+
+.sin-tareas {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+  background-color: #2a2a2e;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
